@@ -50,19 +50,19 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "Hollie L.",          handle: "@hollie",          testimonial: "The most professional and friendly clinician, achieved great results tailored to my needs.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-standing-bathroom_1157-20467.jpg",          imageAlt: "aesthetic clinic interior clean"},
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-standing-bathroom_1157-20467.jpg?_wi=1",          imageAlt: "aesthetic clinic interior clean"},
         {
           name: "Georgia T.",          handle: "@georgia",          testimonial: "Astounded at the amount of knowledge the practitioner had about these procedures.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-woman-going-through-microblading-treatment_23-2149102677.jpg",          imageAlt: "aesthetic clinic interior clean"},
+          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-woman-going-through-microblading-treatment_23-2149102677.jpg?_wi=1",          imageAlt: "aesthetic clinic interior clean"},
         {
           name: "Elisabeta L.",          handle: "@elisabeta",          testimonial: "The team treated me with so much care and warmth. I have felt heard and respected.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautician-spa-beauty-salon-applies-cream-client-s-face-girl-lies-cosmetology-table_343596-4278.jpg",          imageAlt: "aesthetic clinic interior clean"},
+          imageSrc: "http://img.b2bpic.net/free-photo/beautician-spa-beauty-salon-applies-cream-client-s-face-girl-lies-cosmetology-table_343596-4278.jpg?_wi=1",          imageAlt: "aesthetic clinic interior clean"},
         {
           name: "Alexandra V.",          handle: "@alexandra",          testimonial: "Extremely impressed and delighted with the consultation and service.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/black-woman-with-short-haircut-studio-shoot-closeup-wearing-glasses-cobra_633478-1581.jpg",          imageAlt: "aesthetic clinic interior clean"},
+          imageSrc: "http://img.b2bpic.net/free-photo/black-woman-with-short-haircut-studio-shoot-closeup-wearing-glasses-cobra_633478-1581.jpg?_wi=1",          imageAlt: "aesthetic clinic interior clean"},
         {
           name: "Sarah M.",          handle: "@sarah",          testimonial: "They made it so easy. I was nervous but the team explained the process perfectly.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/elegant-couple-draws-art-studio_1157-30469.jpg",          imageAlt: "aesthetic clinic interior clean"},
+          imageSrc: "http://img.b2bpic.net/free-photo/elegant-couple-draws-art-studio_1157-30469.jpg?_wi=1",          imageAlt: "aesthetic clinic interior clean"},
       ]}
       buttons={[
         {
@@ -70,7 +70,7 @@ export default function LandingPage() {
         {
           text: "Book Today",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-woman-standing-bathroom_1157-20467.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-woman-standing-bathroom_1157-20467.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/portrait-adult-businesswoman-smiling_23-2148452640.jpg",          alt: "Portrait of adult businesswoman smiling"},
@@ -95,11 +95,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Fat Dissolving",          description: "Non-invasive body contouring for stubborn fat reduction.",          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-woman-going-through-microblading-treatment_23-2149102677.jpg"},
+          title: "Fat Dissolving",          description: "Non-invasive body contouring for stubborn fat reduction.",          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-woman-going-through-microblading-treatment_23-2149102677.jpg?_wi=2"},
         {
-          title: "Dermal Fillers",          description: "Bespoke volumising treatments for lips and facial contours.",          imageSrc: "http://img.b2bpic.net/free-photo/beautician-spa-beauty-salon-applies-cream-client-s-face-girl-lies-cosmetology-table_343596-4278.jpg"},
+          title: "Dermal Fillers",          description: "Bespoke volumising treatments for lips and facial contours.",          imageSrc: "http://img.b2bpic.net/free-photo/beautician-spa-beauty-salon-applies-cream-client-s-face-girl-lies-cosmetology-table_343596-4278.jpg?_wi=2"},
         {
-          title: "Skin Rejuvenation",          description: "Intense hydration and lifting with premium skin boosters.",          imageSrc: "http://img.b2bpic.net/free-photo/black-woman-with-short-haircut-studio-shoot-closeup-wearing-glasses-cobra_633478-1581.jpg"},
+          title: "Skin Rejuvenation",          description: "Intense hydration and lifting with premium skin boosters.",          imageSrc: "http://img.b2bpic.net/free-photo/black-woman-with-short-haircut-studio-shoot-closeup-wearing-glasses-cobra_633478-1581.jpg?_wi=2"},
       ]}
       title="Our Treatments"
       description="Expert aesthetic care tailored to your unique beauty goals."
@@ -124,7 +124,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "Hollie L.",          role: "Patient",          testimonial: "Professional, friendly, and great results.",          imageSrc: "http://img.b2bpic.net/free-photo/elegant-couple-draws-art-studio_1157-30469.jpg"},
+          id: "1",          name: "Hollie L.",          role: "Patient",          testimonial: "Professional, friendly, and great results.",          imageSrc: "http://img.b2bpic.net/free-photo/elegant-couple-draws-art-studio_1157-30469.jpg?_wi=2"},
         {
           id: "2",          name: "Georgia T.",          role: "Patient",          testimonial: "Knowledgeable specialists who care about safety.",          imageSrc: "http://img.b2bpic.net/free-photo/smiley-front-view-business-man_23-2148763836.jpg"},
         {
